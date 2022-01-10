@@ -3,7 +3,7 @@
 Staff Incharge : Prof. Sandeep Kudal
 
  | Sr.no | Name | Branch | Address | Hobbies | Interested | Photo |
- | 01. | V R Bhavyashree Gowda | Chemical | Madhugiri(tq), Tumukar(di), | Reading books | Learning the history |
+ | 01. | V R Bhavyashree Gowda | Chemical | Madhugiri(tq), Tumukar(di), | Reading books | Learning the history |[[https://github.com/Think-Practically/KLE-F8/blob/main/IMG-20220108-WA0004.jpg|]]
  | 02. | Mohammad Zain | Chemical | Subhah Nagar, Belagavi, Belagavi(tq),(di) | Riding | ------ |[[https://github.com/Think-Practically/KLE-F8/blob/main/IMG-20220109-WA0000.jpg|]]
  | 03. | Shamrao Patil | Mechanical | Basavan galli, Desur, Belagavi, Belagavi(tq),(di) | Reading and cycling | Playing with new digital tech |[[https://github.com/Think-Practically/KLE-F8/blob/main/IMG-20220107-WA0009.jpg|]]
  | 04. | Shankar Gulaganji | Civil | Shigli, Laxmeshwar(tq), Gadag(di) | Reading | seeing tech videos and playing |
